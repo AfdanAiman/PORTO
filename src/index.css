@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-ink text-zinc-300 font-sans antialiased overflow-x-hidden; }
+::selection { background: rgba(109,124,255,.35); color: #fff; }
+.glass { @apply border border-line bg-white/[0.03] backdrop-blur-md; }
+.grad-text { @apply bg-gradient-to-r from-accent to-accent2 bg-clip-text text-transparent; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; } }
